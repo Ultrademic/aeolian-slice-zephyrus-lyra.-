@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  background: #05030a;
+}
+
+/* No scroll-bounce / pull-to-refresh, no text selection or callouts while playing */
+html, body {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* The visible-viewport box (see viewport.ts). Every full-screen layer uses this
+   instead of inset-0 / h-screen, so nothing hides behind browser bars. */
+.app-viewport {
+  position: fixed;
+  top: var(--vv-top, 0px);
+  left: var(--vv-left, 0px);
+  width: var(--vvw, 100dvw);
+  height: var(--vvh, 100dvh);
+}

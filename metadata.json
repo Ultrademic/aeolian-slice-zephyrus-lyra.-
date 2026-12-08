@@ -1,0 +1,6 @@
+{
+  "name": "Blank Canvas",
+  "description": "A clean blank canvas ready for incoming application files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
